@@ -10,7 +10,7 @@
             Cette page contient <strong>uniquement</strong> du code HTML.<br/>
           
 
-            Voici quelques petits tests :
+            Voici quelques petits tests : 
 
 
         </p>
