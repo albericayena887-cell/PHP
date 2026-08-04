@@ -31,6 +31,6 @@ $users = [
 $lines = 3; // nombre d'utilisateurs dans le tableau
 $counter = 0;
 while ($counter < $lines) {
-    echo $users[$counter]['full_name'] . ' ' . $users[$counter]['email'] . '<br />';
+    echo $users[$counter]['full_name'] . ' ' . $users[$counter]['email'] . '<br>';
     $counter++;
 }

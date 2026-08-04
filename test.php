@@ -15,7 +15,7 @@
 
         </p>
         <?php
-        $userAgee='17';
+        $userAge='17';
         $userAge="15";
         $userAges=55;
         $variable = "Mon'nom'est Mathieu";
@@ -23,7 +23,7 @@
         $isAuthor = true;
         $isAdministrator = false;
         echo"$userAge";
-        echo"$userAgee";
+        echo"$userAge";
         echo$variable;
         echo$variables;
         
@@ -35,6 +35,7 @@
 
 
         ?>
+       
         <?php 
         echo "Bonjour mathieu et bienvenue sur le site !";
         
